@@ -1,0 +1,18 @@
+{
+  "name": "pkai-backend",
+  "version": "1.0.0",
+  "description": "Backend PKAI - jembatan keyboard Android ke Cloudflare Workers AI",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
